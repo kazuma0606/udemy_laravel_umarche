@@ -1,6 +1,8 @@
 <?php
 
+use App\Http\Controllers\ComponentTestController;
 use Illuminate\Support\Facades\Route;
+// use App\Http\Controllers\Auth\AuthenticatedSessionController;
 
 /*
 |--------------------------------------------------------------------------
@@ -20,5 +22,8 @@ Route::get('/', function () {
 Route::get('/dashboard', function () {
     return view('dashboard');
 })->middleware(['auth'])->name('dashboard');
+
+Route::get('/component-test1', [ComponentTestController::class, 'showComponent1'])->name('showComponent1');
+Route::get('/component-test2', [ComponentTestController::class, 'showComponent2'])->name('showComponent2');
 
 require __DIR__.'/auth.php';

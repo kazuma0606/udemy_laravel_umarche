@@ -27,5 +27,6 @@ Route::get('/dashboard', function () {
 Route::get('/component-test1', [ComponentTestController::class, 'showComponent1'])->name('showComponent1');
 Route::get('/component-test2', [ComponentTestController::class, 'showComponent2'])->name('showComponent2');
 Route::get('/servicecontainertest', [LifeCycleTestController::class, 'showServiceContainerTest'])->name('showServiceContainerTest');
+Route::get('/serviceprovidertest', [LifeCycleTestController::class, 'showServiceProviderTest'])->name('showServiceContainerTest');
 
 require __DIR__.'/auth.php';

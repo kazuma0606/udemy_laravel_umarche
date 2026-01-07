@@ -24,6 +24,15 @@ class LifeCycleTestController extends Controller
 
         dd($test, app());
     }
+
+    public function showServiceProviderTest() {
+        $encrypt = app()->make('encrypter');
+        $password = $encrypt->encrypt('password');
+
+        $sample = app()->make('serviceProviderTest');
+
+        dd($sample,$password, $encrypt->decrypt($password));
+    }
 }
 
 class Sapmple {

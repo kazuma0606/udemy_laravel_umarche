@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\ComponentTestController;
+use App\Http\Controllers\LifeCycleTestController;
 use Illuminate\Support\Facades\Route;
 // use App\Http\Controllers\Auth\AuthenticatedSessionController;
 
@@ -25,5 +26,6 @@ Route::get('/dashboard', function () {
 
 Route::get('/component-test1', [ComponentTestController::class, 'showComponent1'])->name('showComponent1');
 Route::get('/component-test2', [ComponentTestController::class, 'showComponent2'])->name('showComponent2');
+Route::get('/servicecontainertest', [LifeCycleTestController::class, 'showServiceContainerTest'])->name('showServiceContainerTest');
 
 require __DIR__.'/auth.php';
